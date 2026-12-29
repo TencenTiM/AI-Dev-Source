@@ -1,4 +1,4 @@
-# AI开发源 · AlgerMusicPlayer iOS 官方侧载源
+# AI 小作坊 · AlgerMusicPlayer iOS 官方侧载源
 
 纯原生 **Swift 6 + SwiftUI + iOS 26 液态玻璃（Liquid Glass）** 多平台无损音乐播放器官方自签分发仓库。
 
