@@ -2,7 +2,7 @@
 
 纯原生 **Swift 6 + SwiftUI + iOS 26 液态玻璃（Liquid Glass）** 多平台无损音乐播放器官方自签分发仓库。
 
-## 一键订阅软件源（AltStore / SideStore / Feather / 轻松签 / 全能签）
+## 一键订阅软件源（Seal / AltStore / SideStore / Feather / 轻松签 / 全能签）
 
 在侧载或签名工具中添加以下任一源地址即可直接下载安装，发新版后刷新源点击「更新」即可无损覆盖，自动保留全部本地歌单与配置：
 
